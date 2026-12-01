@@ -14,7 +14,7 @@ Android shows a percentage and a lightning bolt. It doesn't tell you how many wa
 | Price | Free demo, one single purchase unlocks the full version |
 | Network | No Internet permission: nothing leaves the device |
 | Language | The app interface is in French |
-| Status | Coming soon on Google Play |
+| Status | **Available on [itch.io](https://blancroc.itch.io/pile)** · Google Play coming soon |
 
 ## What it does
 
