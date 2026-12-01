@@ -11,9 +11,9 @@ Android affiche un pourcentage et un éclair. Il ne dit ni combien de watts entr
 | | |
 |---|---|
 | Plateforme | Android 8 et plus, téléphone et tablette |
-| Prix | Démo gratuite, un seul achat débloque la version complète |
+| Prix | itch.io : un seul paiement pour la version complète · Google Play (bientôt) : démo gratuite, un seul achat débloque la version complète |
 | Réseau | Aucune autorisation Internet : rien ne sort de l'appareil |
-| Langue | L'interface est en français |
+| Langue | Français et anglais (suit la langue de l'appareil, réglable dans l'appli) |
 | État | **Disponible sur [itch.io](https://blancroc.itch.io/pile)** · Google Play bientôt |
 
 ## Ce que fait Pile
