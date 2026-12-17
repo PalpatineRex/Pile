@@ -10,9 +10,9 @@ Android affiche un pourcentage et un éclair. Il ne dit ni combien de watts entr
 
 | | |
 |---|---|
-| Plateforme | Android 8 et plus, téléphone et tablette |
+| Plateforme | Android 8 et plus, téléphone et tablette · Windows 10 et plus récent · Linux avec Python 3 (Steam Deck en mode Bureau) |
 | Prix | itch.io : un seul paiement pour la version complète · Google Play (bientôt) : démo gratuite, un seul achat débloque la version complète |
-| Réseau | Aucune autorisation Internet : rien ne sort de l'appareil |
+| Réseau | Android : aucune autorisation Internet. Sur ordinateur : rien n'est envoyé. Rien ne sort de l'appareil |
 | Langue | Français et anglais (suit la langue de l'appareil, réglable dans l'appli) |
 | État | **Disponible sur [itch.io](https://blancroc.itch.io/pile)** · Google Play bientôt |
 
@@ -35,6 +35,19 @@ Android affiche un pourcentage et un éclair. Il ne dit ni combien de watts entr
 <img src="docs/sante.png" alt="Santé de la batterie" width="250">
 </p>
 
+## Sur ordinateur aussi
+
+<p align="center"><img src="docs/bureau_fr.png" alt="Pile pour Windows et Linux : l'onglet Maintenant et l'onglet Charge" width="620"></p>
+
+Un portable ou une console portable vit sur batterie, lui aussi. Pile pour Windows et Linux montre le même écran dans une petite fenêtre.
+
+- **La mesure tourne à part.** Fermer la fenêtre n'arrête rien, et la mesure peut démarrer avec la session.
+- **Couvercle fermé, console en veille.** Au réveil, Pile compte ce que la veille a coûté et prévient si la machine s'est vidée en dormant.
+- **Les mêmes outils.** Watts réels, test et classement des chargeurs, vraie capacité, alertes.
+- **Ce qui change.** Pas d'onglet Applis ni de signaux d'automatisation sur ordinateur. Beaucoup de portables ne donnent pas la température de leur batterie : Pile affiche alors un tiret, pas un chiffre inventé.
+
+Windows : décompresser le dossier « Pile » et lancer Pile.exe. Linux et Steam Deck : décompresser, puis lancer `bash installer.sh` (Python 3, et un navigateur de la famille Chromium pour la fenêtre).
+
 ## Démo gratuite et version complète
 
 Pile mesure dès l'installation. Au déblocage, l'historique est déjà là.
@@ -51,7 +64,7 @@ Un seul achat, sans abonnement.
 
 ## Notice et confidentialité
 
-- [Notice d'utilisation (PDF, 11 pages)](docs/Pile-notice.pdf)
+- [Notice d'utilisation (PDF, 12 pages)](docs/Pile-notice.pdf)
 - [Politique de confidentialité](https://blancroc.com/pile/privacy.html) : Pile ne collecte rien.
 
 ## Les limites, dites franchement
