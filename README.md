@@ -10,9 +10,9 @@ Android shows a percentage and a lightning bolt. It doesn't tell you how many wa
 
 | | |
 |---|---|
-| Platform | Android 8 and newer, phones and tablets |
+| Platform | Android 8 and newer, phones and tablets · Windows 10 and newer · Linux with Python 3 (Steam Deck in Desktop Mode) |
 | Price | itch.io: one payment for the full version · Google Play (coming soon): free demo, one single purchase unlocks the full version |
-| Network | No Internet permission: nothing leaves the device |
+| Network | Android: no Internet permission. On a computer: nothing is sent anywhere. Nothing leaves the device |
 | Language | English and French (follows the device language, switchable in the app) |
 | Status | **Available on [itch.io](https://blancroc.itch.io/pile)** · Google Play coming soon |
 
@@ -35,6 +35,19 @@ Android shows a percentage and a lightning bolt. It doesn't tell you how many wa
 <img src="docs/sante.png" alt="Battery health" width="250">
 </p>
 
+## On your laptop too
+
+<p align="center"><img src="docs/bureau.png" alt="Pile for Windows and Linux: the Now tab and the Charge tab" width="620"></p>
+
+Laptops and handhelds run on a battery too. Pile for Windows and Linux shows the same screen in a small window of its own.
+
+- **Measuring runs on its own.** Closing the window stops nothing, and measuring can start with your session.
+- **Lid shut, handheld asleep.** On wake-up, Pile counts what the sleep cost and warns you when the machine drained while it was supposed to rest.
+- **The same tools.** Real watts, charger test and ranking, real capacity, alerts.
+- **What is different.** No per-app tab and no automation signals on a computer. Many laptops do not report the temperature of their battery: Pile then shows a dash instead of a made-up figure.
+
+Windows: unzip the “Pile” folder and run Pile.exe. Linux and Steam Deck: unpack, then run `bash installer.sh` (Python 3, and a Chromium-family browser for the window).
+
 ## Free demo and full version
 
 Pile measures from the moment it is installed. When you unlock, your history is already there.
@@ -51,7 +64,7 @@ One purchase, no subscription.
 
 ## Manual and privacy
 
-- [User manual (PDF, in French, 11 pages)](docs/Pile-notice.pdf)
+- [User manual (PDF, in French, 12 pages)](docs/Pile-notice.pdf)
 - [Privacy policy](https://blancroc.com/pile/privacy.html): Pile collects nothing.
 
 ## Honest limits
