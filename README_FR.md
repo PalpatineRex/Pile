@@ -10,7 +10,7 @@ Android affiche un pourcentage et un éclair. Il ne dit ni combien de watts entr
 
 | | |
 |---|---|
-| Plateforme | Android 8 et plus, téléphone et tablette · Windows 10 et plus récent · Linux avec Python 3 (Steam Deck en mode Bureau) |
+| Plateforme | Android 8 et plus, téléphone et tablette · Windows 10 et plus récent · Linux (Steam Deck en mode Bureau) |
 | Prix | itch.io : un seul paiement pour la version complète · Google Play (bientôt) : démo gratuite, un seul achat débloque la version complète |
 | Réseau | Android : aucune autorisation Internet. Sur ordinateur : rien n'est envoyé. Rien ne sort de l'appareil |
 | Langue | Français et anglais (suit la langue de l'appareil, réglable dans l'appli) |
@@ -46,7 +46,7 @@ Un portable ou une console portable vit sur batterie, lui aussi. Pile pour Windo
 - **Les mêmes outils.** Watts réels, test et classement des chargeurs, vraie capacité, alertes.
 - **Ce qui change.** Pas d'onglet Applis ni de signaux d'automatisation sur ordinateur. Beaucoup de portables ne donnent pas la température de leur batterie : Pile affiche alors un tiret, pas un chiffre inventé.
 
-Windows : décompresser le dossier « Pile » et lancer Pile.exe. Linux et Steam Deck : décompresser, puis lancer `bash installer.sh` (Python 3, et un navigateur de la famille Chromium pour la fenêtre).
+Windows : décompresser le dossier « Pile » et lancer Pile.exe. Linux et Steam Deck : décompresser, puis lancer `bash installer.sh`. La fenêtre demande un navigateur de la famille Chromium.
 
 ## Démo gratuite et version complète
 
